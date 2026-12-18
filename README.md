@@ -1,2 +1,2 @@
 # w210g-arm1
-w225s A2 marker
+w225s closing control marker
